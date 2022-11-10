@@ -1,1 +1,1 @@
-Wiki de del programa
+Wiki del programa
