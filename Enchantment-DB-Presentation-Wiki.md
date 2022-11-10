@@ -1,0 +1,1 @@
+Wiki de la parte grafica del programa
